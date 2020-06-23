@@ -1,3 +1,7 @@
 ### Welcome to the NNApproximator wiki!
 
+***
+
 Pages:
+
+* [Instructions: How to add a new command line parameter](https://github.com/prinz7/NNApproximator/wiki/Add-a-new-command-line-parameter)
