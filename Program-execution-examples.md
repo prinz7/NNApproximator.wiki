@@ -27,18 +27,19 @@ NNApproximator -i data.csv -ni 3 -no 2 --inWeights myWeights --validate --valida
 
 ***
 
-##### Ex.3: Train a network with 4 layers with 177 nodes each for 2 days while the mean squared error improves at least by 0.0000000001:
+##### Ex.3: Save the min/max values (`minMax.csv`) of the training data with activated logarithmic scaling of the output values:
+
+```cpp
+NNApproximator -i data.csv -ni 3 -no 2 --logScaling --outMinMax minMax.csv --validate --validatePercentage 100
+```
+
+***
+
+##### Ex.4: Train a network with 4 layers with 177 nodes each for 2 days while the mean squared error improves at least by 0.0000000001:
 
 ```cpp
 NNApproximator -i data.csv -ni 3 -no 2 --layers 4 --nodes 177 --timeoutInHours 48 --epsilon 0.0000000001
 ```
 
-***
-
-##### Ex.4: Save the min/max values (`minMax.csv`) of the training data with activated logarithmic scaling of the output values:
-
-```cpp
-NNApproximator -i data.csv -ni 3 -no 2 --logScaling --outMinMax minMax.csv --validate --validatePercentage 100
-```
 
 If on a pre-trained network other values than the training data are inputted for e.g. the validation, it is important to input the min/max values of the training data, so the normalization works correctly. Any scaling which is active during the training has to be active too when outputting the min/max values. The last two parameters in this example are only set to prevent a training.
