@@ -30,7 +30,7 @@ NNApproximator -i data.csv -ni 3 -no 2 --inWeights myWeights --validate --valida
 ##### Ex.3: Save the min/max values (`minMax.csv`) of the training data with activated logarithmic scaling of the output values:
 
 ```cpp
-NNApproximator -i data.csv -ni 3 -no 2 --logScaling --outMinMax minMax.csv --validate --validatePercentage 100
+NNApproximator -i data.csv -ni 3 -no 2 --logScaling --outMinMax minMaxLog.csv --validate --validatePercentage 100
 ```
 
 ***
